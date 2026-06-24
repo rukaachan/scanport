@@ -1,0 +1,6 @@
+__pycache__/
+.ruff_cache/
+.venv/
+flet/
+scan_history.json
+scannerport_report.*
